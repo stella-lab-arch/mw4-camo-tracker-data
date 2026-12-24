@@ -1,0 +1,942 @@
+{
+  "game": "Call of Duty: Modern Warfare 4 (2026)",
+  "updated": "2026-12-24",
+  "source": "https://mw4tools.com/camos",
+  "interactive_tracker": "https://mw4tools.com/camo-tracker",
+  "totals": {
+    "weapons": 37,
+    "launch_weapons": 33,
+    "season_1_weapons": 4,
+    "ticks_per_weapon": 15,
+    "total_weapon_ticks": 555,
+    "special_camos": 111,
+    "divergence_weapons_required": 33,
+    "max_skippable_weapons": 4
+  },
+  "completionist_by_class": {
+    "Assault Rifle": {
+      "mp": [
+        "15 kills in 1 match",
+        "50 Headshots",
+        "25 Double Kills"
+      ],
+      "dmz": [
+        "100 kills in 1 match",
+        "100 Headshots",
+        "50 Double Kills"
+      ]
+    },
+    "SMG": {
+      "mp": [
+        "15 kills in 1 match",
+        "25 kills from behind",
+        "50 Hipfire kills"
+      ],
+      "dmz": [
+        "100 kills in 1 match",
+        "75 kills from behind",
+        "100 Hipfire kills"
+      ]
+    },
+    "Shotgun": {
+      "mp": [
+        "15 kills in 1 match",
+        "125 Hipfire kills (JAK 12: 50)",
+        "2 kills w/o reload ×25"
+      ],
+      "dmz": [
+        "100 kills in 1 match",
+        "125 Hipfire kills",
+        "2 kills w/o reload ×50"
+      ]
+    },
+    "LMG": {
+      "mp": [
+        "15 kills in 1 match",
+        "3 kills w/o dying ×15",
+        "2 kills holding trigger ×25"
+      ],
+      "dmz": [
+        "100 kills in 1 match",
+        "3 kills w/o damage ×50",
+        "2 kills holding trigger ×75"
+      ]
+    },
+    "Marksman Rifle": {
+      "mp": [
+        "15 kills in 1 match",
+        "75 Prone kills",
+        "75 One Shot kills"
+      ],
+      "dmz": [
+        "100 kills in 1 match",
+        "150 Prone kills",
+        "150 One Shot kills"
+      ]
+    },
+    "Sniper Rifle": {
+      "mp": [
+        "15 kills in 1 match",
+        "75 Prone kills",
+        "75 One Shot kills"
+      ],
+      "dmz": [
+        "100 kills in 1 match",
+        "150 Prone kills",
+        "150 One Shot kills"
+      ]
+    },
+    "Pistol": {
+      "mp": [
+        "15 kills in 1 match",
+        "20 kills from behind",
+        "40 Hipfire kills"
+      ],
+      "dmz": [
+        "100 kills in 1 match",
+        "75 kills from behind",
+        "100 Hipfire kills"
+      ]
+    },
+    "Launcher": {
+      "mp": [
+        "15 kills in 1 match",
+        "2 kills w/o damage ×15",
+        "10 kills in 1 match ×7"
+      ],
+      "dmz": [
+        "50–100 kills in 1 match",
+        "2 kills w/o damage ×50",
+        "10 kills in 1 match ×15"
+      ]
+    },
+    "Melee": {
+      "mp": [
+        "15 kills in 1 match",
+        "3 kills w/o dying ×15",
+        "25 kills from behind"
+      ],
+      "dmz": [
+        "100 kills in 1 match",
+        "3 kills w/o damage ×50",
+        "75 kills from behind"
+      ]
+    }
+  },
+  "weapons": [
+    {
+      "name": "Axion",
+      "class": "Assault Rifle",
+      "unlock_level": 52,
+      "special_camos": [
+        {
+          "name": "Cyan",
+          "mp": "2 kills without reloading, 25 times",
+          "dmz": "2 kills without reloading, 50 times"
+        },
+        {
+          "name": "Splinter Rock",
+          "mp": "20 Longshot kills",
+          "dmz": "75 Longshot kills"
+        },
+        {
+          "name": "Sunset Tropic",
+          "mp": "25 kills with Miri 40MM launcher",
+          "dmz": "75 kills with Miri 40MM launcher"
+        }
+      ]
+    },
+    {
+      "name": "Cronen Osprey",
+      "class": "Assault Rifle",
+      "unlock_level": "Season 1 / Challenge",
+      "special_camos": [
+        {
+          "name": "In the Weeds",
+          "mp": "20 Hipfire kills",
+          "dmz": "75 Point Blank kills"
+        },
+        {
+          "name": "Dark Ichor",
+          "mp": "50 ADS kills",
+          "dmz": "20 Mounted kills"
+        },
+        {
+          "name": "Chained",
+          "mp": "2 kills without reloading, 25 times",
+          "dmz": "50 ADS kills"
+        }
+      ]
+    },
+    {
+      "name": "Cronen Squall",
+      "class": "Assault Rifle",
+      "unlock_level": 55,
+      "special_camos": [
+        {
+          "name": "Oni",
+          "mp": "20 Point Blank kills",
+          "dmz": "75 Point Blank kills"
+        },
+        {
+          "name": "Optical Reverb",
+          "mp": "3 kills without dying, 15 times",
+          "dmz": "50 ADS kills"
+        },
+        {
+          "name": "Urban Smoke",
+          "mp": "20 Mounted kills",
+          "dmz": "20 Mounted kills"
+        }
+      ]
+    },
+    {
+      "name": "Han 86",
+      "class": "Assault Rifle",
+      "unlock_level": 4,
+      "special_camos": [
+        {
+          "name": "Red",
+          "mp": "3 kills without dying, 15 times",
+          "dmz": "3 kills without taking damage, 50 times"
+        },
+        {
+          "name": "Smoke",
+          "mp": "20 Mounted kills",
+          "dmz": "75 Mounted kills"
+        },
+        {
+          "name": "Stormwave",
+          "mp": "50 kills with a Silencer",
+          "dmz": "125 kills with a Silencer"
+        }
+      ]
+    },
+    {
+      "name": "Hyeon Burst",
+      "class": "Assault Rifle",
+      "unlock_level": 21,
+      "special_camos": [
+        {
+          "name": "Red Rain",
+          "mp": "20 Longshot kills",
+          "dmz": "75 Longshot kills"
+        },
+        {
+          "name": "Ponderosa",
+          "mp": "2 kills without reloading, 10 times",
+          "dmz": "2 kills without reloading, 30 times"
+        },
+        {
+          "name": "Kitty Kaos",
+          "mp": "100 kills with a Silencer",
+          "dmz": "250 kills with a Silencer"
+        }
+      ]
+    },
+    {
+      "name": "Kastov 762",
+      "class": "Assault Rifle",
+      "unlock_level": 34,
+      "special_camos": [
+        {
+          "name": "Raster Aux",
+          "mp": "20 Longshot kills",
+          "dmz": "75 Longshot kills"
+        },
+        {
+          "name": "Yellow",
+          "mp": "30 Hipfire kills",
+          "dmz": "100 Hipfire kills"
+        },
+        {
+          "name": "Samnim",
+          "mp": "3 kills without dying, 10 times",
+          "dmz": "5 kills without taking damage, 25 times"
+        }
+      ]
+    },
+    {
+      "name": "M4",
+      "class": "Assault Rifle",
+      "unlock_level": 14,
+      "special_camos": [
+        {
+          "name": "Myriad",
+          "mp": "20 Point Blank kills",
+          "dmz": "75 Point Blank kills"
+        },
+        {
+          "name": "Green",
+          "mp": "25 kills from behind",
+          "dmz": "100 kills from behind"
+        },
+        {
+          "name": "Night Ops",
+          "mp": "20 Mounted kills",
+          "dmz": "75 Mounted kills"
+        }
+      ]
+    },
+    {
+      "name": "Oden",
+      "class": "Assault Rifle",
+      "unlock_level": 39,
+      "special_camos": [
+        {
+          "name": "Dark Moss",
+          "mp": "25 kills with Miri 40MM launcher",
+          "dmz": "75 kills with Miri 40MM launcher"
+        },
+        {
+          "name": "Shale",
+          "mp": "2 kills without reloading, 10 times",
+          "dmz": "2 kills without reloading, 30 times"
+        },
+        {
+          "name": "Hot Rod",
+          "mp": "100 ADS kills",
+          "dmz": "250 ADS kills"
+        }
+      ]
+    },
+    {
+      "name": "Patriot XMR",
+      "class": "Assault Rifle",
+      "unlock_level": 27,
+      "special_camos": [
+        {
+          "name": "Disperse",
+          "mp": "30 Longshot kills",
+          "dmz": "100 Longshot kills"
+        },
+        {
+          "name": "Dune Sea",
+          "mp": "20 Hipfire kills",
+          "dmz": "75 Hipfire kills"
+        },
+        {
+          "name": "Scorch",
+          "mp": "50 kills with a Silencer",
+          "dmz": "125 kills with a Silencer"
+        }
+      ]
+    },
+    {
+      "name": "CSG-35",
+      "class": "SMG",
+      "unlock_level": "Season 1 / Challenge",
+      "special_camos": [
+        {
+          "name": "Polyhedron",
+          "mp": "3 kills without dying, 20 times",
+          "dmz": "125 ADS kills"
+        },
+        {
+          "name": "Rind",
+          "mp": "50 kills with a Silencer",
+          "dmz": "30 Double Kills"
+        },
+        {
+          "name": "Black Grip",
+          "mp": "50 kills while moving",
+          "dmz": "3 kills without taking damage, 50 times"
+        }
+      ]
+    },
+    {
+      "name": "ISO Nightshade",
+      "class": "SMG",
+      "unlock_level": 4,
+      "special_camos": [
+        {
+          "name": "Black Topo",
+          "mp": "10 Double Kills",
+          "dmz": "30 Double Kills"
+        },
+        {
+          "name": "Brown",
+          "mp": "3 kills without dying, 15 times",
+          "dmz": "3 kills without taking damage, 50 times"
+        },
+        {
+          "name": "Asphalt",
+          "mp": "50 ADS kills",
+          "dmz": "125 ADS kills"
+        }
+      ]
+    },
+    {
+      "name": "PPSh-41",
+      "class": "SMG",
+      "unlock_level": 30,
+      "special_camos": [
+        {
+          "name": "Iron",
+          "mp": "20 Longshot kills",
+          "dmz": "75 Longshot kills"
+        },
+        {
+          "name": "Blackwell",
+          "mp": "10 Double Kills",
+          "dmz": "30 Double Kills"
+        },
+        {
+          "name": "Currents",
+          "mp": "100 ADS kills",
+          "dmz": "250 ADS kills"
+        }
+      ]
+    },
+    {
+      "name": "VEL 46",
+      "class": "SMG",
+      "unlock_level": 5,
+      "special_camos": [
+        {
+          "name": "Jungle Shadow",
+          "mp": "20 Prone kills",
+          "dmz": "125 ADS kills"
+        },
+        {
+          "name": "Gunmetal",
+          "mp": "20 Headshots",
+          "dmz": "75 Headshots"
+        },
+        {
+          "name": "Ghast",
+          "mp": "20 Prone kills",
+          "dmz": "100 Prone kills"
+        }
+      ]
+    },
+    {
+      "name": "WZ.55 Striga",
+      "class": "SMG",
+      "unlock_level": 18,
+      "special_camos": [
+        {
+          "name": "Stellation",
+          "mp": "50 kills with a Silencer",
+          "dmz": "125 kills with a Silencer"
+        },
+        {
+          "name": "Dark Tan",
+          "mp": "40 Point Blank kills",
+          "dmz": "100 Point Blank kills"
+        },
+        {
+          "name": "Rattlesnake",
+          "mp": "20 kills while jumping",
+          "dmz": "50 kills while jumping"
+        }
+      ]
+    },
+    {
+      "name": "X-58 Nyx",
+      "class": "SMG",
+      "unlock_level": 46,
+      "special_camos": [
+        {
+          "name": "Carbonated",
+          "mp": "20 Longshot kills",
+          "dmz": "75 Longshot kills"
+        },
+        {
+          "name": "Lime",
+          "mp": "40 Headshots",
+          "dmz": "100 Headshots"
+        },
+        {
+          "name": "Sniper Veil",
+          "mp": "20 kills while moving",
+          "dmz": "75 kills while moving"
+        }
+      ]
+    },
+    {
+      "name": "APOC 338",
+      "class": "LMG",
+      "unlock_level": 44,
+      "special_camos": [
+        {
+          "name": "Mineral",
+          "mp": "20 Longshot kills",
+          "dmz": "75 Longshot kills"
+        },
+        {
+          "name": "Phantom Flux",
+          "mp": "20 Hipfire kills",
+          "dmz": "75 Hipfire kills"
+        },
+        {
+          "name": "Tiger Swipe",
+          "mp": "100 Prone kills",
+          "dmz": "250 Prone kills"
+        }
+      ]
+    },
+    {
+      "name": "FiNN LMG",
+      "class": "LMG",
+      "unlock_level": 4,
+      "special_camos": [
+        {
+          "name": "Desert Tactics",
+          "mp": "20 Point Blank kills",
+          "dmz": "75 Point Blank kills"
+        },
+        {
+          "name": "Thunderhead",
+          "mp": "30 Longshot kills",
+          "dmz": "100 Longshot kills"
+        },
+        {
+          "name": "Green Tiger",
+          "mp": "2 kills without reloading, 10 times",
+          "dmz": "2 kills without reloading, 30 times"
+        }
+      ]
+    },
+    {
+      "name": "Type 73",
+      "class": "LMG",
+      "unlock_level": 9,
+      "special_camos": [
+        {
+          "name": "Outcrop",
+          "mp": "10 Double Kills",
+          "dmz": "30 Double Kills"
+        },
+        {
+          "name": "Foxtrail",
+          "mp": "40 Headshots",
+          "dmz": "100 Headshots"
+        },
+        {
+          "name": "Ash Pine",
+          "mp": "20 Mounted kills",
+          "dmz": "75 Mounted kills"
+        }
+      ]
+    },
+    {
+      "name": "MAR-9",
+      "class": "Marksman Rifle",
+      "unlock_level": 4,
+      "special_camos": [
+        {
+          "name": "Mangrove",
+          "mp": "20 Mounted kills",
+          "dmz": "75 Mounted kills"
+        },
+        {
+          "name": "White",
+          "mp": "30 Longshot kills",
+          "dmz": "100 Longshot kills"
+        },
+        {
+          "name": "Fungal Grid",
+          "mp": "25 Crouched kills",
+          "dmz": "75 Crouched kills"
+        }
+      ]
+    },
+    {
+      "name": "Mosin-Nagant",
+      "class": "Marksman Rifle",
+      "unlock_level": 36,
+      "special_camos": [
+        {
+          "name": "Ice Sheer",
+          "mp": "25 Headshots",
+          "dmz": "75 Headshots"
+        },
+        {
+          "name": "Sticker Shock",
+          "mp": "20 Headshots",
+          "dmz": "250 kills while Focused"
+        },
+        {
+          "name": "Fractal Snow",
+          "mp": "3 kills without dying, 15 times",
+          "dmz": "2 kills without dying, 30 times"
+        }
+      ]
+    },
+    {
+      "name": "Oris 8.6",
+      "class": "Marksman Rifle",
+      "unlock_level": 11,
+      "special_camos": [
+        {
+          "name": "Hibiscus",
+          "mp": "10 Quickscope kills",
+          "dmz": "50 Quickscope kills"
+        },
+        {
+          "name": "Fire Topo",
+          "mp": "20 Double Kills",
+          "dmz": "50 Double Kills"
+        },
+        {
+          "name": "Deep Space",
+          "mp": "3 kills without dying, 15 times",
+          "dmz": "3 kills without taking damage, 50 times"
+        }
+      ]
+    },
+    {
+      "name": "Astaroth.57",
+      "class": "Sniper Rifle",
+      "unlock_level": 25,
+      "special_camos": [
+        {
+          "name": "Dry Brush",
+          "mp": "3 kills without dying, 10 times",
+          "dmz": "3 kills without taking damage, 25 times"
+        },
+        {
+          "name": "Dread Plague",
+          "mp": "2 kills within 5s, 20 times",
+          "dmz": "2 kills within 5s, 50 times"
+        },
+        {
+          "name": "Backcountry",
+          "mp": "20 Mounted kills",
+          "dmz": "75 Mounted kills"
+        }
+      ]
+    },
+    {
+      "name": "KG-7 Vulcan",
+      "class": "Sniper Rifle",
+      "unlock_level": 4,
+      "special_camos": [
+        {
+          "name": "Tension",
+          "mp": "2 kills without taking damage, 20 times",
+          "dmz": "2 kills without taking damage, 30 times"
+        },
+        {
+          "name": "Spidersilk",
+          "mp": "20 Headshots",
+          "dmz": "75 kills while Focused"
+        },
+        {
+          "name": "Treeline",
+          "mp": "10 Hipfire kills",
+          "dmz": "Check in-game DMZ menu"
+        }
+      ]
+    },
+    {
+      "name": "Signal 50",
+      "class": "Sniper Rifle",
+      "unlock_level": 50,
+      "special_camos": [
+        {
+          "name": "Anaconda",
+          "mp": "2 kills within 5s, 10 times",
+          "dmz": "2 kills within 5s, 25 times"
+        },
+        {
+          "name": "Sunburn",
+          "mp": "40 Longshot kills",
+          "dmz": "100 One Shot kills"
+        },
+        {
+          "name": "Ripplewave",
+          "mp": "20 Quickscope kills",
+          "dmz": "30 Quickscope kills"
+        }
+      ]
+    },
+    {
+      "name": "JAK 12",
+      "class": "Shotgun",
+      "unlock_level": "Season 1 / Challenge",
+      "special_camos": [
+        {
+          "name": "Landfall",
+          "mp": "20 kills while jumping",
+          "dmz": "75 kills while jumping"
+        },
+        {
+          "name": "High Woods",
+          "mp": "30 kills while not moving",
+          "dmz": "150 kills while not moving"
+        },
+        {
+          "name": "Lowtac",
+          "mp": "40 kills while sliding",
+          "dmz": "100 kills while jumping"
+        }
+      ]
+    },
+    {
+      "name": "Rezi 12",
+      "class": "Shotgun",
+      "unlock_level": 4,
+      "special_camos": [
+        {
+          "name": "Struck Oil",
+          "mp": "20 Point Blank kills",
+          "dmz": "75 Point Blank kills"
+        },
+        {
+          "name": "Brushstroke",
+          "mp": "10 Longshot kills",
+          "dmz": "50 Longshot kills"
+        },
+        {
+          "name": "White Pine",
+          "mp": "40 kills while jumping",
+          "dmz": "100 kills while jumping"
+        }
+      ]
+    },
+    {
+      "name": "Warlord",
+      "class": "Shotgun",
+      "unlock_level": 32,
+      "special_camos": [
+        {
+          "name": "Redshift",
+          "mp": "20 kills while moving",
+          "dmz": "75 kills while moving"
+        },
+        {
+          "name": "Magma Ire",
+          "mp": "50 Prone kills",
+          "dmz": "125 Prone kills"
+        },
+        {
+          "name": "Corrupted Clay",
+          "mp": "10 Double Kills",
+          "dmz": "30 Double Kills"
+        }
+      ]
+    },
+    {
+      "name": ".50 GS",
+      "class": "Pistol",
+      "unlock_level": 41,
+      "special_camos": [
+        {
+          "name": "Splatter Ops",
+          "mp": "7 Double Kills",
+          "dmz": "20 Double Kills"
+        },
+        {
+          "name": "Red Tiger",
+          "mp": "30 Point Blank kills",
+          "dmz": "75 Point Blank kills"
+        },
+        {
+          "name": "Frosted",
+          "mp": "20 Headshots",
+          "dmz": "75 Headshots"
+        }
+      ]
+    },
+    {
+      "name": "Krait P68",
+      "class": "Pistol",
+      "unlock_level": 7,
+      "special_camos": [
+        {
+          "name": "Off Grid",
+          "mp": "15 kills while Ledge Hanging",
+          "dmz": "50 kills while Ledge Hanging"
+        },
+        {
+          "name": "Urban Flamingo",
+          "mp": "15 Point Blank kills",
+          "dmz": "50 Point Blank kills"
+        },
+        {
+          "name": "Smokescreen",
+          "mp": "50 kills with a Silencer",
+          "dmz": "125 kills with a Silencer"
+        }
+      ]
+    },
+    {
+      "name": "Mojave .357",
+      "class": "Pistol",
+      "unlock_level": 48,
+      "special_camos": [
+        {
+          "name": "Miami",
+          "mp": "20 Headshots",
+          "dmz": "50 One Shot kills"
+        },
+        {
+          "name": "Wallpaper",
+          "mp": "7 Double Kills",
+          "dmz": "2 kills without reloading, 20 times"
+        },
+        {
+          "name": "Garland",
+          "mp": "30 Point Blank kills",
+          "dmz": "75 Point Blank kills"
+        }
+      ]
+    },
+    {
+      "name": "Sang 9mm",
+      "class": "Pistol",
+      "unlock_level": 4,
+      "special_camos": [
+        {
+          "name": "Snakeskin",
+          "mp": "50 Akimbo kills",
+          "dmz": "3 kills without taking damage, 15 times"
+        },
+        {
+          "name": "Space Time",
+          "mp": "3 kills without dying, 5 times",
+          "dmz": "125 Akimbo kills"
+        },
+        {
+          "name": "Autumn",
+          "mp": "25 ADS kills",
+          "dmz": "75 ADS kills"
+        }
+      ]
+    },
+    {
+      "name": "JOKR",
+      "class": "Launcher",
+      "unlock_level": 43,
+      "special_camos": [
+        {
+          "name": "Thicket",
+          "mp": "10 Direct Shot kills",
+          "dmz": "15 Double Kills"
+        },
+        {
+          "name": "Blue Tiger",
+          "mp": "Destroy 30 Killstreaks/Vehicles",
+          "dmz": "Destroy 50 Killstreaks/Vehicles"
+        },
+        {
+          "name": "Tectonic",
+          "mp": "5 Double Kills",
+          "dmz": "25 Longshot kills"
+        }
+      ]
+    },
+    {
+      "name": "PILA",
+      "class": "Launcher",
+      "unlock_level": 4,
+      "special_camos": [
+        {
+          "name": "Frontier",
+          "mp": "10 Direct Shot kills",
+          "dmz": "25 Direct Shot kills"
+        },
+        {
+          "name": "Sandwash",
+          "mp": "5 Double Kills",
+          "dmz": "100 Double Kills"
+        },
+        {
+          "name": "Digital Fall",
+          "mp": "Destroy 30 Killstreaks/Vehicles",
+          "dmz": "Destroy 50 Killstreaks/Vehicles"
+        }
+      ]
+    },
+    {
+      "name": "PM-40 Anvil",
+      "class": "Launcher",
+      "unlock_level": 54,
+      "special_camos": [
+        {
+          "name": "Recursive",
+          "mp": "5 Double Kills",
+          "dmz": "2 kills without reloading, 20 times"
+        },
+        {
+          "name": "Urban Standard",
+          "mp": "Destroy 30 Killstreaks/Vehicles",
+          "dmz": "100 kills while moving"
+        },
+        {
+          "name": "Night Snow",
+          "mp": "10 Direct Shot kills",
+          "dmz": "25 Direct Shot kills"
+        }
+      ]
+    },
+    {
+      "name": "RPG 8",
+      "class": "Launcher",
+      "unlock_level": 23,
+      "special_camos": [
+        {
+          "name": "Stone Bits",
+          "mp": "5 Double Kills",
+          "dmz": "25 Longshot kills"
+        },
+        {
+          "name": "Bubblegum Ops",
+          "mp": "Destroy 30 Killstreaks/Vehicles",
+          "dmz": "Destroy 50 Killstreaks/Vehicles"
+        },
+        {
+          "name": "Digi Bark",
+          "mp": "10 Direct Shot kills",
+          "dmz": "25 Prone kills"
+        }
+      ]
+    },
+    {
+      "name": "FSS Carbon Edge 1095",
+      "class": "Melee",
+      "unlock_level": 4,
+      "special_camos": [
+        {
+          "name": "Raster Lite",
+          "mp": "25 kills while jumping",
+          "dmz": "100 kills while jumping"
+        },
+        {
+          "name": "Stockpile",
+          "mp": "25 Heavy Melee Finisher kills",
+          "dmz": "75 Heavy Melee Finisher kills"
+        },
+        {
+          "name": "Deathbed",
+          "mp": "2 kills within 5s, 25 times",
+          "dmz": "2 kills within 5s, 50 times"
+        }
+      ]
+    },
+    {
+      "name": "ZLR Talonhawk",
+      "class": "Melee",
+      "unlock_level": "Season 1 / Challenge",
+      "special_camos": [
+        {
+          "name": "Chemical Remix",
+          "mp": "25 kills while jumping",
+          "dmz": "100 kills while jumping"
+        },
+        {
+          "name": "Peat",
+          "mp": "25 Heavy Melee Finisher kills",
+          "dmz": "75 Heavy Melee Finisher kills"
+        },
+        {
+          "name": "Reef Wash",
+          "mp": "2 kills within 5s, 25 times",
+          "dmz": "2 kills within 5s, 50 times"
+        }
+      ]
+    }
+  ]
+}
